@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "title": "Vibe learning",
+    "description": "Persistent /vibe-learning composer mode: explain by drawing a model."
+  },
+  "chip": {
+    "on": {
+      "aria": "$name output style is on. Activate to turn it off.",
+      "title": "$name output style is on — click, or press Delete, to turn it off"
+    },
+    "exitFailed": "Could not turn the style off"
+  }
+}

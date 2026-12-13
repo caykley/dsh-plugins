@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "title": "Vibe Learning 学习模式",
+    "description": "在输入框常驻 /vibe-learning 标记，用画图方式讲懂概念。"
+  },
+  "chip": {
+    "on": {
+      "aria": "$name 输出风格已开启，点击可关闭。",
+      "title": "$name 输出风格已开启 — 点击或按 Delete 关闭"
+    },
+    "exitFailed": "关闭失败"
+  }
+}

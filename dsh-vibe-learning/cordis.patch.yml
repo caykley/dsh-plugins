@@ -1,0 +1,9 @@
+# dsh-vibe-learning bundle patch.
+#
+# The entry name is the BARE package name on purpose: the client-module scanner
+# treats it as a package specifier and resolves `<name>/package.json`, so a
+# subpath entry would be cached as "not a client package" and the browser half
+# would never load.
+- insert:
+    - id: dsh-vibe-learning
+      name: 'dsh-vibe-learning'

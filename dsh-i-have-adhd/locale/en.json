@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "title": "ADHD output style",
+    "description": "Keeps persistent /i-have-adhd and /vibe-learning chips in the composer; delete a chip to turn that style off."
+  },
+  "chip": {
+    "on": {
+      "aria": "$name output style is on. Activate to turn it off.",
+      "title": "$name output style is on — click, or press Delete, to turn it off"
+    },
+    "exitFailed": "Could not turn the style off"
+  }
+}
